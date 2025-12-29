@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GoDrive Car Rental and Self Drive Cars
+</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <img src="logo.png" alt="GoDrive Car Rental and Self Drive Cars
+ Logo" class="logo">
+            <h1>GoDrive Car Rental and Self Drive Cars
+</h1>
+            <p class="subtitle">Select a review, copy it, and paste it on Google!</p>
+        </div>
+
+        <div class="review-card">
+            <p class="review-text" id="rev1">"Excellent service and very clean cars. The booking process was very smooth. Best car rental experience!"</p>
+            <button class="copy-btn" onclick="copyAndRedirect('rev1')">Copy & Post Review</button>
+        </div>
+
+        <div class="review-card">
+            <p class="review-text" id="rev2">"Professional staff and well-maintained vehicles. Highly recommend GoDrive for self-drive cars."</p>
+            <button class="copy-btn" onclick="copyAndRedirect('rev2')">Copy & Post Review</button>
+        </div>
+
+        <div class="review-card">
+            <p class="review-text" id="rev3">"Great variety of cars at affordable prices. Very easy to rent and return. Will book again!"</p>
+            <button class="copy-btn" onclick="copyAndRedirect('rev3')">Copy & Post Review</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
